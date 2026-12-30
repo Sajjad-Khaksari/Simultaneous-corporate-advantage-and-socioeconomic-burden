@@ -96,6 +96,9 @@ end
 % Journal of Political Economy, 76(2), 169-217. https://doi.org/10.1086/259394
 % HM Treasury. (2026). The Green Book (2026). On transfers and discounting.
 % https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026
+% Prof. Paolo Brandimarte (PoliTO). Handbook in Monte Carlo Simulation: 
+% Applications in Financial Engineering, Risk Management, and Economics. 
+% 2014. John Wiley & Sons, Inc.
 % Khaksari, S. K. (2026). Freedom of Establishment within the European
 % Union and Italian Family-Owned Road Haulage Companie. PoliTO.
 % No parameter estimates, legal conclusions or causal findings are implied.
