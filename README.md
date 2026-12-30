@@ -1,0 +1,2 @@
+# Simultaneous-corporate-advantage-and-socioeconomic-burden
+This study critically examines the socioeconomic, legal, and organizational implications of the “freedom of establishment within the European Union”, with emphasis on Italian family-owned trucking entities: https://www.researchgate.net/publication/285600104_FREEDOM_OF_ESTABLISHMENT_WITHIN_THE_EUROPEAN_UNION_ITALIAN_FAMILY-RUN_TRANSPORT_COMPANIES
